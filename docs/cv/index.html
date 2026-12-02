@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV — Aryaman Bhagat</title>
+  <meta name="description" content="Curriculum Vitae of Aryaman Bhagat — Software Engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AB</span>
+        <span>Aryaman Bhagat</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#skills">Skills</a></li>
+          <li><a href="/#education">Education</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/music/">Music</a></li>
+          <li><a href="/photography/">Photography</a></li>
+          <li><a class="active" href="/cv/">CV</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12"/>
+            <line x1="4" x2="20" y1="6" y2="6"/>
+            <line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero no-print">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap;">
+        <div>
+          <span class="section-kicker">Resume</span>
+          <h1>Curriculum Vitae</h1>
+          <p>High-level public summary of experience, skills, and education.</p>
+        </div>
+        <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </section>
+
+    <section style="padding-bottom: 64px;">
+      <div class="container">
+        <article class="cv-sheet">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; margin-bottom:24px;">
+            <div>
+              <h1 style="margin:0 0 6px; font-size:1.9rem; letter-spacing:-0.02em;">Aryaman Bhagat</h1>
+              <div style="color:var(--text-muted); font-size:0.98rem;">Software Engineer · Distributed Systems, Quantitative Development &amp; AI Tooling</div>
+            </div>
+            <div style="font-family:var(--font-mono); font-size:0.84rem; color:var(--text-muted); line-height:1.7;">
+              <div><a href="mailto:aryamanbhagat2000@gmail.com">aryamanbhagat2000@gmail.com</a></div>
+              <div><a href="https://github.com/AryamanBhagat" target="_blank" rel="noopener noreferrer">github.com/AryamanBhagat</a></div>
+              <div><a href="https://twitter.com/Aryaman_Bhagat" target="_blank" rel="noopener noreferrer">twitter.com/Aryaman_Bhagat</a></div>
+            </div>
+          </div>
+
+          <div class="cv-block">
+            <h2>Technical Skills</h2>
+            <p class="card-desc">
+              <strong>Languages:</strong> Java, Python, C++ (17/20), Go, SQL<br>
+              <strong>Backend &amp; Data:</strong> Spring Boot, Apache Kafka, Oracle, Hibernate, Quartz<br>
+              <strong>Cloud &amp; Operations:</strong> Kubernetes, AWS, CI/CD, OpenSearch, Observability &amp; SRE Practices<br>
+              <strong>AI &amp; Quantitative Focus:</strong> AI Agents, MCP Tooling, LLM Workflows, Numerical Methods, Derivatives &amp; Risk
+            </p>
+          </div>
+
+          <div class="cv-block">
+            <h2>Experience</h2>
+
+            <div class="cv-item">
+              <div class="cv-item-head">
+                <h3>J.P. Morgan — Software Engineer</h3>
+                <span class="card-meta">Financial Technology</span>
+              </div>
+              <p class="card-desc">
+                Distributed backend engineering, event-driven data platforms, production reliability engineering,
+                and AI-assisted developer tooling.
+              </p>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-head">
+                <h3>Confluent — Software Engineer</h3>
+                <span class="card-meta">Cloud &amp; Streaming Infrastructure</span>
+              </div>
+              <p class="card-desc">
+                Cloud infrastructure, networking, and platform engineering for distributed event-streaming systems.
+              </p>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-head">
+                <h3>Amazon — Software Development Engineer</h3>
+                <span class="card-meta">Backend Systems</span>
+              </div>
+              <p class="card-desc">
+                Scalable backend service development and operational engineering on AWS.
+              </p>
+            </div>
+          </div>
+
+          <div class="cv-block">
+            <h2>Education &amp; Credentials</h2>
+
+            <div class="cv-item">
+              <div class="cv-item-head">
+                <h3>Birla Institute of Technology and Science (BITS), Pilani</h3>
+                <span class="card-meta">Engineering</span>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-head">
+                <h3>CFA Institute — CFA Level I Candidate</h3>
+                <span class="card-meta">Finance &amp; Quantitative Methods</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Aryaman Bhagat</div>
+      <div class="footer-links">
+        <a href="https://github.com/AryamanBhagat" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://twitter.com/Aryaman_Bhagat" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="mailto:aryamanbhagat2000@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
